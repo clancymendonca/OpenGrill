@@ -1,6 +1,4 @@
-<p align="center">
-  OpenGrill
-</p>
+<h1 align="center">OpenGrill</h1>
 
 <p align="center">
   <strong>An open-source smart grilling platform powered by ESP32, FastAPI, React Native, and Open Hardware.</strong>
