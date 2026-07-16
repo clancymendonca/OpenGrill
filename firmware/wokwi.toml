@@ -1,0 +1,12 @@
+[wokwi]
+version = 1
+# Point to the compiled binary and ELF files. 
+
+# If you compile using PlatformIO instead:
+firmware = '.pio/build/esp32dev/firmware.bin'
+elf = '.pio/build/esp32dev/firmware.elf'
+gdbServerPort = 19754
+
+# If you compile using Arduino IDE instead, uncomment these:
+# firmware = 'build/sketch.ino.bin'
+# elf = 'build/sketch.ino.elf'

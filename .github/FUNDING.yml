@@ -1,0 +1,8 @@
+# GitHub Sponsors and community funding platforms config
+# Ref: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+github: [clancymendonca] # Replace with your GitHub username or organization
+patreon: opengrill
+open_collective: opengrill
+ko_fi: opengrill
+custom: ['https://opengrill.com/donate']

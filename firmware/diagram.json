@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "author": "Clancy",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 83.4, "left": -189.2, "attrs": {} },
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": -235.3, "left": -216.2, "attrs": {} },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": -25.66,
+      "left": 278.63,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    { "type": "wokwi-ds18b20", "id": "temp1", "top": -116.33, "left": 71.28, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 51.4,
+      "left": -10.45,
+      "rotate": 270,
+      "attrs": { "value": "4.7k" }
+    },
+    { "type": "wokwi-ds18b20", "id": "temp2", "top": -116.33, "left": 160.0, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 51.4,
+      "left": 80.0,
+      "rotate": 270,
+      "attrs": { "value": "4.7k" }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": -250.0,
+      "left": 50.0,
+      "attrs": { "common": "cathode" }
+    },
+    { "type": "wokwi-buzzer", "id": "buzzer1", "top": -250.0, "left": 180.0, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_start",
+      "top": 200.0,
+      "left": 100.0,
+      "attrs": { "color": "green", "label": "Start" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_lift",
+      "top": 200.0,
+      "left": 180.0,
+      "attrs": { "color": "blue", "label": "Lift" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_flip",
+      "top": 200.0,
+      "left": 260.0,
+      "attrs": { "color": "yellow", "label": "Flip" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_estop",
+      "top": 200.0,
+      "left": 340.0,
+      "attrs": { "color": "red", "label": "E-Stop" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 300.0,
+      "left": 260.0,
+      "rotate": 270,
+      "attrs": { "value": "10k" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": 300.0,
+      "left": 340.0,
+      "rotate": 270,
+      "attrs": { "value": "10k" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_hall_bot",
+      "top": 100.0,
+      "left": -380.0,
+      "attrs": { "color": "grey", "label": "Hall Bot" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_hall_cook",
+      "top": 160.0,
+      "left": -380.0,
+      "attrs": { "color": "grey", "label": "Hall Cook" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_hall_top",
+      "top": 220.0,
+      "left": -380.0,
+      "attrs": { "color": "grey", "label": "Hall Top" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_hall_rot",
+      "top": 280.0,
+      "left": -380.0,
+      "attrs": { "color": "grey", "label": "Hall Rot" }
+    },
+    { "type": "wokwi-servo", "id": "servo_lift", "top": -260.0, "left": 300.0, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo_flip", "top": -260.0, "left": 450.0, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:3V3", "bb1:tp.1", "red", [ "h47.7", "v124.8", "h-104.8" ] ],
+    [ "esp:GND.1", "bb1:tn.1", "black", [ "h57.3", "v153.5", "h-114.4" ] ],
+    
+    [ "bb1:tp.33", "oled1:VCC", "red", [ "v-153.3", "h104.65" ] ],
+    [ "bb1:tn.33", "oled1:GND", "black", [ "v-144.1", "h95.2" ] ],
+    [ "oled1:SDA", "esp:D21", "green", [ "v0" ] ],
+    [ "oled1:SCL", "esp:D22", "green", [ "v0" ] ],
+    
+    [ "temp1:VCC", "bb1:tp.21", "red", [ "v28.8", "h-9.6", "v134.1" ] ],
+    [ "temp1:GND", "bb1:tn.21", "black", [ "v28.8", "h9.6", "v144.1" ] ],
+    [ "temp1:DQ", "bb1:20t.a", "green", [ "v201.6" ] ],
+    [ "esp:D4", "bb1:20t.a", "green", [ "h28.5", "v144.1", "v105.6" ] ],
+    [ "bb1:tp.20", "r1:2", "red", [ "v-86.1", "h-48.8" ] ],
+    [ "r1:1", "bb1:20t.a", "green", [ "v48" ] ],
+    
+    [ "temp2:VCC", "bb1:tp.28", "red", [ "v28.8", "h-9.6", "v134.1" ] ],
+    [ "temp2:GND", "bb1:tn.28", "black", [ "v28.8", "h9.6", "v144.1" ] ],
+    [ "temp2:DQ", "bb1:28t.a", "green", [ "v201.6" ] ],
+    [ "esp:D5", "bb1:28t.a", "green", [ "h28.5", "v144.1", "v105.6" ] ],
+    [ "bb1:tp.27", "r2:2", "red", [ "v-86.1", "h-48.8" ] ],
+    [ "r2:1", "bb1:28t.a", "green", [ "v48" ] ],
+    
+    [ "esp:D25", "rgb1:R", "red", [ "v0" ] ],
+    [ "esp:D26", "rgb1:G", "green", [ "v0" ] ],
+    [ "esp:D27", "rgb1:B", "blue", [ "v0" ] ],
+    [ "rgb1:COM", "bb1:tn.10", "black", [ "v0" ] ],
+    
+    [ "esp:D14", "buzzer1:1", "purple", [ "v0" ] ],
+    [ "buzzer1:2", "bb1:tn.18", "black", [ "v0" ] ],
+
+    [ "btn_start:1.A", "esp:D32", "green", [ "v0" ] ],
+    [ "btn_start:2.A", "bb1:tn.5", "black", [ "v0" ] ],
+    
+    [ "btn_lift:1.A", "esp:D33", "blue", [ "v0" ] ],
+    [ "btn_lift:2.A", "bb1:tn.7", "black", [ "v0" ] ],
+    
+    [ "btn_flip:1.A", "esp:D34", "yellow", [ "v0" ] ],
+    [ "btn_flip:2.A", "bb1:tn.9", "black", [ "v0" ] ],
+    [ "r3:1", "esp:D34", "yellow", [ "v0" ] ],
+    [ "r3:2", "bb1:tp.9", "red", [ "v0" ] ],
+
+    [ "btn_estop:1.A", "esp:D35", "red", [ "v0" ] ],
+    [ "btn_estop:2.A", "bb1:tn.11", "black", [ "v0" ] ],
+    [ "r4:1", "esp:D35", "red", [ "v0" ] ],
+    [ "r4:2", "bb1:tp.11", "red", [ "v0" ] ],
+
+    [ "btn_hall_bot:1.A", "esp:D12", "grey", [ "v0" ] ],
+    [ "btn_hall_bot:2.A", "bb1:tn.12", "black", [ "v0" ] ],
+
+    [ "btn_hall_cook:1.A", "esp:D13", "grey", [ "v0" ] ],
+    [ "btn_hall_cook:2.A", "bb1:tn.14", "black", [ "v0" ] ],
+
+    [ "btn_hall_top:1.A", "esp:D15", "grey", [ "v0" ] ],
+    [ "btn_hall_top:2.A", "bb1:tn.16", "black", [ "v0" ] ],
+
+    [ "btn_hall_rot:1.A", "esp:D16", "grey", [ "v0" ] ],
+    [ "btn_hall_rot:2.A", "bb1:tn.18", "black", [ "v0" ] ],
+
+    [ "servo_lift:PWM", "esp:D18", "orange", [ "v0" ] ],
+    [ "servo_lift:GND", "bb1:tn.22", "black", [ "v0" ] ],
+    [ "servo_lift:VCC", "bb1:tp.22", "red", [ "v0" ] ],
+
+    [ "servo_flip:PWM", "esp:D19", "orange", [ "v0" ] ],
+    [ "servo_flip:GND", "bb1:tn.24", "black", [ "v0" ] ],
+    [ "servo_flip:VCC", "bb1:tp.24", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

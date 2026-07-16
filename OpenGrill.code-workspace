@@ -1,0 +1,28 @@
+{
+  "folders": [
+    {
+      "name": "OpenGrill Root",
+      "path": "."
+    },
+    {
+      "name": "Firmware (ESP32-S3)",
+      "path": "firmware"
+    },
+    {
+      "name": "Backend (FastAPI)",
+      "path": "backend"
+    },
+    {
+      "name": "Mobile (React Native)",
+      "path": "mobile"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/.pio": true,
+      "**/node_modules": true,
+      "**/.expo": true
+    }
+  }
+}

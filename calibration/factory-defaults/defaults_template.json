@@ -1,0 +1,18 @@
+{
+  "device_class": "OpenGrill-v1",
+  "firmware_version": "0.1.0-alpha",
+  "calibration": {
+    "thermocouple_offsets_c": [0.0, 0.0, 0.0, 0.0],
+    "hall_sensor_threshold_gauss": 450,
+    "fan_min_duty_cycle_pct": 15,
+    "fan_max_duty_cycle_pct": 100
+  },
+  "wifi": {
+    "ap_ssid_prefix": "OpenGrill_Setup_",
+    "ap_channel": 6
+  },
+  "mqtt": {
+    "broker_port": 8883,
+    "keepalive_sec": 60
+  }
+}

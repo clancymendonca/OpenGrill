@@ -1,0 +1,14 @@
+# Global owners
+*       @lead-architect
+
+# Firmware components
+/firmware/     @embedded-team
+
+# Backend API
+/backend/      @backend-team
+
+# React Native Client
+/mobile/       @mobile-team
+
+# Infrastructure
+/infrastructure/ @devops-team
