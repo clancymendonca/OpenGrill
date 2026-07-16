@@ -1,7 +1,7 @@
 # OpenGrill 🍖🔥
 
 <p align="center">
-  <img src="assets/logo/logo.png" alt="OpenGrill Logo" width="200" height="200" />
+  <code>[ OpenGrill Logo Placeholder ]</code>
 </p>
 
 <p align="center">
@@ -156,11 +156,11 @@ We believe in open development. Here is what the current release looks like:
 
 | Mobile App Dashboard | Wokwi Hardware Simulation |
 | :---: | :---: |
-| ![Mobile App Preview](assets/screenshots/mobile_app.png) | ![Wokwi Simulation](assets/screenshots/wokwi_simulation.png) |
+| *[Screenshot Placeholder]* | *[Screenshot Placeholder]* |
 | **ESP32 Firmware Shell** | **CAD Enclosure Design** |
-| ![Firmware Preview](assets/screenshots/firmware_output.png) | ![CAD Design Preview](assets/screenshots/cad_design.png) |
+| *[Screenshot Placeholder]* | *[Screenshot Placeholder]* |
 | **PCB KiCad Layout** | **Modular Architecture Block** |
-| ![PCB Layout Preview](assets/screenshots/pcb_layout.png) | ![Architecture Diagram Preview](assets/screenshots/architecture_diagram.png) |
+| *[Screenshot Placeholder]* | *[Screenshot Placeholder]* |
 
 ---
 
