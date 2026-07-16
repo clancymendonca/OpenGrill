@@ -1,7 +1,5 @@
-# OpenGrill 🍖🔥
-
 <p align="center">
-  <code>[ OpenGrill Logo Placeholder ]</code>
+  OpenGrill
 </p>
 
 <p align="center">
